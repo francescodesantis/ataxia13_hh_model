@@ -1,6 +1,3 @@
-# Macica MNTB model with modified Na inactivation (h) kinetics; everything else as in params.py
-# (same values as the parameters block of hh_macica_modh.nestml).
-# Load in a notebook with  param_set = "params_modh"  and apply with  nest.SetDefaults(NEURON_MODEL, PARAMS).
 import math
 
 PARAMS = {

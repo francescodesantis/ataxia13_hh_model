@@ -1,5 +1,3 @@
-# Default parameters of the Macica MNTB model (same values as the parameters block of hh_macica.nestml).
-# Load in a notebook with  param_set = "params"  and apply with  nest.SetDefaults(NEURON_MODEL, PARAMS).
 import math
 
 PARAMS = {
